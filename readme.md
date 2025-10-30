@@ -1,7 +1,21 @@
+# Rust 101 Workshop
+
+Small hands-on Rust Workshop for total beginners.
+Code to this workshop:
+- [Part 1 of the workshop](https://github.com/yguenduez/rust-101-slides)
+- [Part 2 of the workshop](https://github.com/yguenduez/rust-101)
+- Part 3 of the workshop: This project here
+
 # Rust 101 - AOC challenge
 
-After learning the basics of Rust, you can start solving Advent of Code challenges.
+After learning the basics of Rust, you can start solving Advent of Code challenges with creativity and research.
 This challenge is from Advent of Code 2022 (see [origin](https://adventofcode.com/2022/day/1)).
+
+If you need further ressouces to rust, have a look at the
+- [Rust book](https://doc.rust-lang.org/book/)
+- [Rust by Example](https://doc.rust-lang.org/rust-by-example)
+
+books
 
 ## Challenge Description
 
